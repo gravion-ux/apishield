@@ -162,7 +162,7 @@ Add `--json` for machine-readable output.
 
 ```bash
 pip install -e . pytest
-python -m pytest        # 59 tests: rules, gateway, redaction, config, report, demo
+python -m pytest        # 66 tests: rules, gateway, redaction, config, report, demo
 python -m apishield.cli demo
 ```
 
